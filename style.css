@@ -22,9 +22,9 @@ CSS STRUCTURE:
 --------------------------------------------------------------*/
 body {
 
-  background-color: #f0ece5;
-
-
+  background-color: #dad5c1;
+  background-size: 3500px;
+ 
   --heading-font: "Abril Fatface", serif;
   --heading-font-weight: 400;
   --heading-color: var(--bs-primary);
@@ -44,7 +44,7 @@ body {
 
 
  --bs-primary: #35191 5;
-  --bs-primary-dark: #520a00;
+  --bs-primary-dark: #000000;
   --bs-secondary: #f0ece5;
   --bs-black: #111;
   --bs-light: #F1F1F0;
@@ -623,6 +623,7 @@ header {
   .contact-image {
     margin-bottom: 0;
     margin-top: 0;
+    
   }
 }
 
